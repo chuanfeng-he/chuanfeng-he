@@ -38,7 +38,7 @@ I maintain zero-dependency Python developer infrastructure, AI coding-agent secu
 ### Selected Upstream Open-Source Contributions
 
 - **[Imbad0202/academic-research-skills#1322](https://github.com/Imbad0202/academic-research-skills/pull/1322)** *(Merged · 61k+ ★)* — Fixed unquoted invalid YAML date/timestamp crashes (`ValueError`) in the Obsidian literature-corpus adapter so malformed notes route cleanly to the schema-validated rejection log without aborting vault imports.
-- **[miqdadbadjuber/anti-slop#92](https://github.com/miqdadbadjuber/anti-slop/pull/92)** *(11.6k+ ★)* — Fixed unreachable `--max-kf` keyframe downsampling truncation and uncovered leading/trailing scroll gap validation in `antislop-pixel` video timeline preflight analysis.
+- **[miqdadbadjuber/anti-slop#92](https://github.com/miqdadbadjuber/anti-slop/pull/92)** *(Merged · 11.6k+ ★)* — Fixed unreachable `--max-kf` keyframe downsampling truncation and uncovered leading/trailing scroll gap validation in `antislop-pixel` video timeline preflight analysis.
 - **[XuehaiPan/nvitop#246](https://github.com/XuehaiPan/nvitop/pull/246)** *(7.2k+ ★)* — Fixed `NA` / `NaN` per-process GPU memory propagation (Windows WDDM / MIG) in `select_devices(..., free_accounts=...)` and `nvisel --account-as-free`.
 - **[MinishLab/semble#356](https://github.com/MinishLab/semble/pull/356)** *(6.5k+ ★)* — Enforced `filter_languages` and `filter_paths` intersection, empty-match short-circuiting, and `selector`-scoped symbol-definition reranking in `SembleIndex.search`.
 - **[citrolabs/ego-lite#1000](https://github.com/citrolabs/ego-lite/issues/1000)** *(28.8k+ ★)* — Diagnosed and supplied a tested patch for Linux coarse-timestamp VFS inode-reuse stale cache reads in `PageLedgerStore` immutable snapshot mode.
