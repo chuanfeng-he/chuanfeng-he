@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="chuanfeng-he Open Source Engineering Portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#09131c"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="accentEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="accentAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 26px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f8fafc; }
+      .sub { font: 400 13.5px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94a3b8; }
+      .pill-title { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #e2e8f0; }
+      .pill-desc { font: 400 11.5px ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94a3b8; }
+      .tag { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1.0; } }
+      .live-dot { animation: pulse 2.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="960" height="280" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#1e293b" stroke-width="0.6" opacity="0.45">
+    <line x1="0" y1="76" x2="960" y2="76"/>
+    <line x1="320" y1="76" x2="320" y2="280"/>
+    <line x1="640" y1="76" x2="640" y2="280"/>
+  </g>
+
+  <!-- Header -->
+  <circle cx="34" cy="38" r="5.5" fill="#10b981" class="live-dot"/>
+  <text x="50" y="34" class="title">chuanfeng-he</text>
+  <text x="50" y="56" class="sub">Open-Source Maintainer &amp; Contributor · AI Agent Security · Zero-Dependency Developer Infrastructure · Embodied Robotics</text>
+
+  <rect x="760" y="20" width="172" height="32" rx="16" fill="#0f172a" stroke="#06b6d4" stroke-width="1"/>
+  <text x="846" y="40" text-anchor="middle" class="tag" fill="#38bdf8">13 OSS Tools · SARIF · MCP</text>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(24, 96)">
+    <rect width="272" height="160" rx="12" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="272" height="3.5" rx="2" fill="url(#accentEmerald)"/>
+    <text x="18" y="28" class="tag" fill="#34d399">01 · AI AGENT SECURITY &amp; VERIFICATION</text>
+    <text x="18" y="56" class="pill-title">ctxwarden · honestdiff · mcp-heist</text>
+    <text x="18" y="80" class="pill-desc">Bidirectional prompt-injection, privacy</text>
+    <text x="18" y="98" class="pill-desc">airlock, AST diff reward-hacking verifier,</text>
+    <text x="18" y="116" class="pill-desc">and 10-vault interactive MCP security</text>
+    <text x="18" y="134" class="pill-desc">sandbox with GitHub SARIF v2.1.0 gates.</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(344, 96)">
+    <rect width="272" height="160" rx="12" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="272" height="3.5" rx="2" fill="url(#accentCyan)"/>
+    <text x="18" y="28" class="tag" fill="#38bdf8">02 · DEV &amp; DATA INFRASTRUCTURE</text>
+    <text x="18" y="56" class="pill-title">portradar · sqljsonl · ddlcanvas</text>
+    <text x="18" y="80" class="pill-desc">Zero-dep socket/ancestry exposure radar,</text>
+    <text x="18" y="98" class="pill-desc">SQLite JSON1+FTS5 JSONL engine, OpenAPI</text>
+    <text x="18" y="116" class="pill-desc">contract flight-deck, Thompson-NFA ReDoS</text>
+    <text x="18" y="134" class="pill-desc">analyzer &amp; progressive LaTeX SKILL compiler.</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(664, 96)">
+    <rect width="272" height="160" rx="12" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="272" height="3.5" rx="2" fill="url(#accentAmber)"/>
+    <text x="18" y="28" class="tag" fill="#fbbf24">03 · EMBODIED AI &amp; ROBOTICS</text>
+    <text x="18" y="56" class="pill-title">vla-governor · urdf-xray</text>
+    <text x="18" y="80" class="pill-desc">Real-time Vision-Language-Action chunk</text>
+    <text x="18" y="98" class="pill-desc">temporal ensembler, C1 latency stitcher,</text>
+    <text x="18" y="116" class="pill-desc">6/7-DoF kinematic shield, and ROS2-free</text>
+    <text x="18" y="134" class="pill-desc">MuJoCo/Isaac SPD inertia physics linter.</text>
+  </g>
+</svg>
